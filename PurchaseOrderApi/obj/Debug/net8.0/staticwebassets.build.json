@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "ITXPK/bCS3caWQmA5Q5SedB0ZDQJVzY/V1XHm3aVIP0=",
+  "Source": "PurchaseOrderApi",
+  "BasePath": "_content/PurchaseOrderApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
